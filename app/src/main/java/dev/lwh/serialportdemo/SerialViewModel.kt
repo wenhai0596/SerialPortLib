@@ -48,15 +48,11 @@ class SerialViewModel(application: Application) : AndroidViewModel(application) 
     val memUsage = _memUsage.asStateFlow()
     private val _appMemUsage = MutableStateFlow(0)
     val appMemUsage = _appMemUsage.asStateFlow()
-
     val availablePorts = SerialPortFinder.getAllDevices()
-    // 当前选中的串口路径，默认设置序号为 9 的设备
     var selectedPath by mutableStateOf("/dev/ttyS9")
     val baudRateOptions = listOf(2400, 4800, 9600, 19200, 38400, 57600, 115200)
-    // 当前选中的波特率，默认 9600
     var selectedBaudRate by mutableIntStateOf(9600)
     private var eventJob: Job? = null
-
     private var serialManager:SerialPortManager? = null
     var isConnected by mutableStateOf(false)
         private set
