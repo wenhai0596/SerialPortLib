@@ -8,7 +8,7 @@
 **[AAR](https://github.com/wenhai0596/SerialPortLib/releases)**
 
 
-# 使用方法 How it works
+# 使用方法 Use Cases 
 
 参考 SerialViewModel.kt
 
