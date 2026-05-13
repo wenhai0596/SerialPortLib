@@ -8,11 +8,11 @@
 **[AAR](https://github.com/wenhai0596/SerialPortLib/releases)**
 
 
-# 使用方法
+# 使用方法 How it works
 
 参考 SerialViewModel.kt
 
-## 基础使用方法 How it works
+## 基础使用方法 
 
 **kotlin**
 
