@@ -3,16 +3,16 @@
 串口读取包。
 
 
-**[DEMO APK文件](https://github.com/wenhai0596/SerialPortLib/releases)**
+**[DEMO APK](https://github.com/wenhai0596/SerialPortLib/releases)**
 
-**[AAR包](https://github.com/wenhai0596/SerialPortLib/releases)**
+**[AAR](https://github.com/wenhai0596/SerialPortLib/releases)**
 
 
 # 使用方法
 
 参考 SerialViewModel.kt
 
-## 基础使用方法
+## 基础使用方法 How it works
 
 **kotlin**
 
